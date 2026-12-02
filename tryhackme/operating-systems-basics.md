@@ -27,18 +27,11 @@
 <br>Pare-feu Windows Defender (Windows Defender Firewall) : le pare-feu conçu pour aider à protéger le système contre le trafic réseau non autorisé.
 
 ## Room 3 : Linux CLI basics
-- **Ce que j'ai retenu :**
-- - **Vocabulaire :**
+- **Ce que j'ai retenu :** Comment naviger dans un terminal linux, trouver des fichiers et connaitre les informations systeme.
+- - **Vocabulaire :** kernel : le cœur du système d'exploitation. Il fait le lien entre les applications et le matériel (processeur, mémoire, disque) et gère les ressources du système.
 
 ## Room 4 : Windows CLI basics
-- **Ce que j'ai retenu :**
-- - **Vocabulaire :**
+- **Ce que j'ai retenu :** Comment naviger dans un terminal windows, trouver des fichiers et connaitre des information sur la machine et son reseau.
  
 ## Room 5 : Operating system security
-- **Ce que j'ai retenu :**
-- - **Vocabulaire :**
-
-## Bilan du module
-- Ce que j'ai compris : [...]
-- Ce que je dois revoir : [...]
-- Lien avec mes cours : [par exemple le réseau vu en TP]
+- **Ce que j'ai retenu :** comment se connecter a une machine grâce a ssh et comment créer un bon mot de passe. J'ai aussi appris les differents OS et qu'en cybersécurité on doit proteger l'integrité, la confidentialité et la disponibilité.
