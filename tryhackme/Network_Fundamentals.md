@@ -13,11 +13,10 @@
 - **Vocabulaire :** 
 
 ## Room 3 : OSI model
-- **Ce que j'ai retenu :** 
-- - **Vocabulaire :** kernel : 
+- **Ce que j'ai retenu :** J'ai revu la couche OSI et ses protocoles
 
 ## Room 4 : Paquets & Frames
-- **Ce que j'ai retenu :** 
+- **Ce que j'ai retenu :** J'ai revue la difference entre un paquet et une trame, la difference entre UDP et TCP et l'utilité des ports.
  
 ## Room 5 : Extending your networks
 - **Ce que j'ai retenu :** 
