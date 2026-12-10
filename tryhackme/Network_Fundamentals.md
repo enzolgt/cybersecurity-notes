@@ -19,4 +19,4 @@
 - **Ce que j'ai retenu :** J'ai revue la difference entre un paquet et une trame, la difference entre UDP et TCP et l'utilité des ports.
  
 ## Room 5 : Extending your networks
-- **Ce que j'ai retenu :** 
+- **Ce que j'ai retenu :** J'ai appris l'importance du ports forwarding, les parfeu, comment fonctionne un vpn et la difference entre routeur et switch.
