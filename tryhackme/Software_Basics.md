@@ -13,8 +13,8 @@
 ## Room 3 : Python: Simple Demo
 - **Ce que j'ai retenu :** Connaitre les bases en python, les boucles while et les if, else et elif et les variables 
  
-## Room 5 : JavaScript: Simple Demo
+## Room 4 : JavaScript: Simple Demo
 - **Ce que j'ai retenu :** Connaitre les bases en JavaScript, les boucles while, les if, else if, else et les variables.
 
-## Room 6 : DataBase SQL Basics
+## Room 5 : DataBase SQL Basics
 - **Ce que j'ai retenu :** J'ai appris a faire des recherches dans des bases de donné grâce au SQL.
