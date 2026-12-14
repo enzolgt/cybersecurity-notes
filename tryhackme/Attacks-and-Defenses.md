@@ -4,8 +4,8 @@
 **Période :** decembre 2026
 
 ## Room 1 : The CIA triad
-- **Ce que j'ai retenu :** 
-- **Vocabulaire :** 
+- **Ce que j'ai retenu :** J'ai appris ce qu'on protege vraiment en cyber et comment les différencié et les reconnaitres.
+- **Vocabulaire :** CIA (Confidentiality, Integrity, and Availability): c'est la confidentialité, l'intégrité et la disponibilité;
 
 ## Room 2 : Cryptography Concepts
 - **Ce que j'ai retenu :** 
