@@ -15,5 +15,5 @@
 - **Ce que j'ai retenu :** J'ai appris ce qu'était la sécurité offensive et j'ai put utiliser l'outil gobuster et hydra pour trouver une vulnérablitié dans un site et l'exploiter
 
 ## Room 4 : Become a Defender
-- **Ce que j'ai retenu :** 
-- **Vocabulaire :** 
+- **Ce que j'ai retenu :** J'ai vu une analogie pour comprendre ce qu'on protege en cyber et quels outils sont utilisé
+- **Vocabulaire :** blue team : Un groupe de spécialistes de la cybersécurité chargés de protéger les systèmes et de réagir aux menaces
